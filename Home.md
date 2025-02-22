@@ -1,1 +1,3 @@
 Welcome to the ECSReplication wiki!
+
+ECSReplication 目标是建立一个简单易用的网络同步框架，基于C# unsafe开发，不依赖于游戏引擎，可用于Unity,Unreal,Cocos,Godot等任何游戏引擎，同时附带了一套基于ECS的GamePlay框架，可以让Unity像Unreal那样，对网络同步开箱即用，开发者只用给对应的数据加Attribute的形式，告诉框架这部分数据的同步流向（由Client发送给Server，还是Server发送给Client，谁的数据为Authority），框架层自动按照设定的逻辑帧率，在Component发生变化时候，自动把数据同步给目的地，自动还原出来，并做自动数据校验，在校验通过后应用远端复制过来的数据，并触发OnRep通知应用层
